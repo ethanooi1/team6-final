@@ -1,6 +1,6 @@
 # Group 6 Final Project: Job Change of Data Scientists
 
-**Research question:** Which factors influence a data scientist's decision to stay in their current position or leave for a new opportunity?
+**Research question:** To what extent can demographic, educational, and professional characteristics predict a data scientist's likelihood of seeking a new employment opportunity, and which factors contribute most to this prediction?
 
 **Dataset:** [HR Analytics: Job Change of Data Scientists](https://www.kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists) (Kaggle)
 
