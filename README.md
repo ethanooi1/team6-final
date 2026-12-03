@@ -30,13 +30,13 @@ team6-final/
 ├── data/
 │   ├── og_df.csv                         original Kaggle data (19,158 people)
 │   ├── train_dataset.csv                 training set (15,326 people), used for all modeling
-│   └── test_dataset.csv                  reporting set (3,832 people), only used in Final_Eval
+│   └── test_dataset.csv                  reporting set (3,832 people), only used in Final_Reporting_Set_Eval
 ├── NOTEBOOKS/
 │   ├── Descriptive_Analysis.ipynb        summary statistics and exploratory plots (training set only)
 │   ├── Student1_Namitha_Tholasi.ipynb    logistic regression and SVM
 │   ├── Student2_Ethan_Ooi.ipynb          Random Forest and HistGradientBoosting
 │   ├── student3_Chloe_Wang.ipynb         PyTorch neural network
-│   └── Final_Eval.ipynb                  compares CV results, fits the best model, evaluates on the reporting set
+│   └── Final_Reporting_Set_Eval.ipynb    compares CV results, fits the best model, evaluates on the reporting set
 └── OUTPUT/                               empty, all figures and tables are inline in the notebooks
 ```
 
