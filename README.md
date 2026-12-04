@@ -6,7 +6,7 @@
 
 ## Repository Contents
 
-This repo contains all requirements.
+This repository contains our data (training set and held-out reporting set), a descriptive analysis notebook, each member's individual modeling notebook, a final notebook that evaluates the best model on the reporting set, and our final report.
 
 ### Section 1: Software and Platform
 
