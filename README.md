@@ -10,16 +10,16 @@ This repo contains all requirements.
 
 ### Section 1: Software and Platform
 
-- **Python:** 3.13 (Chloe's notebook was run on 3.12)
+- **Python:** 3.13 (Chloe's notebook was run on 3.12.3)
 - **Jupyter notebooks** (.ipynb)
-- **Packages:** pandas 2.3.3, numpy 2.4.3, scikit-learn 1.8.0, matplotlib 3.10.8, seaborn 0.13.2, PyTorch (only used in Chloe's notebook)
+- **Packages:** pandas 2.3.3, numpy 2.4.3, scikit-learn 1.8.0, matplotlib 3.10.8, seaborn 0.13.2, PyTorch 2.14.1 (only used in Chloe's notebook)
 - **Operating system:** macOS
 
 ```
 pip install pandas numpy scikit-learn matplotlib seaborn torch
 ```
 
-All notebooks read the data from `../data/`, so run them from inside the `NOTEBOOKS` folder.
+All notebooks read the data from `../data/`, so run them from inside the `NOTEBOOKS` folder. Chloe's notebook takes the longest to run, since its grid search trains 108 hyperparameter combinations × 5 folds.
 
 ### Section 2: Map of Documentation
 
@@ -35,8 +35,8 @@ team6-final/
 │   ├── Descriptive_Analysis.ipynb        summary statistics and exploratory plots (training set only)
 │   ├── Student1_Namitha_Tholasi.ipynb    logistic regression and SVM
 │   ├── Student2_Ethan_Ooi.ipynb          Random Forest and HistGradientBoosting
-│   ├── student3_Chloe_Wang.ipynb         PyTorch neural network
-│   └── Final_Reporting_Set_Eval.ipynb    compares CV results, fits the best model, evaluates on the reporting set
+│   ├── Student3_Chloe_Wang.ipynb         PyTorch neural network (one-hidden-layer MLP), threshold optimization, permutation importance
+│   └── Final_Reporting_Set_Eval.ipynb    compares CV results of all 5 models, fits the best (Random Forest), evaluates on the reporting set
 └── OUTPUT/                               empty, all figures and tables are inline in the notebooks
 ```
 
@@ -46,4 +46,4 @@ team6-final/
 |---|---|---|---|
 | Namitha Tholasi | Student 1 | Penalized Logistic Regression (Elastic Net) and Support Vector Machine (RBF kernel) | `NOTEBOOKS/Student1_Namitha_Tholasi.ipynb` |
 | Ethan Ooi | Student 2 | Two ensemble methods: Random Forest (bagging) and Histogram-based Gradient Boosting (boosting) | `NOTEBOOKS/Student2_Ethan_Ooi.ipynb` |
-| Chloe Wang | Student 3 | One neural network implemented and trained in PyTorch | `NOTEBOOKS/student3_Chloe_Wang.ipynb` |
+| Chloe Wang | Student 3 | Neural network in PyTorch: Multi-Layer Perceptron (one ReLU hidden layer, sigmoid output) with a tuned classification threshold | `NOTEBOOKS/Student3_Chloe_Wang.ipynb` |
